@@ -1,4 +1,4 @@
-# Saleae Logic 16 Clone & sigrok
+# Saleae Logic 16 Clone & sigrok on Windows 10
 
 This is the device: https://sigrok.org/wiki/Noname_XL-LOGIC16-100M
 
